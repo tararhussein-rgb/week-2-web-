@@ -1,0 +1,199 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #333;
+    line-height: 1.6;
+}
+
+.header {
+    background-color: #123c69;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.header img {
+    margin-bottom: 10px;
+}
+
+.header h1 {
+    font-size: 35px;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+    color: #123c69;
+    margin-bottom: 20px;
+}
+
+.summary-cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    flex: 1;
+    min-width: 180px;
+    background-color: #eaf2fb;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.card h3 {
+    color: #123c69;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 22px;
+    font-weight: bold;
+    color: #16834a;
+}
+
+/* Expense Form */
+
+.add-expense-section > form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+label {
+    font-weight: bold;
+}
+
+input:not([type="submit"]),
+select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: #16834a;
+    box-shadow: 0 0 5px rgba(22, 131, 74, 0.3);
+}
+
+button {
+    background-color: #16834a;
+    color: white;
+    padding: 13px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #106337;
+}
+
+/* Expense Table */
+
+.expenses-section table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.expenses-section th,
+.expenses-section td {
+    border: 1px solid #ddd;
+    padding: 14px;
+    text-align: left;
+}
+
+.expenses-section thead {
+    background-color: #123c69;
+    color: white;
+}
+
+.expenses-section tr:nth-child(even) {
+    background-color: #eaf2fb;
+}
+
+.expenses-section tbody tr:hover {
+    background-color: #d1e7dd;
+    transition: 0.3s;
+}
+
+/* Instructions */
+
+details {
+    padding: 10px;
+    background-color: #eaf2fb;
+    border-radius: 5px;
+}
+
+summary {
+    font-weight: bold;
+    color: #123c69;
+    cursor: pointer;
+}
+
+details p {
+    margin-top: 10px;
+}
+
+/* Video */
+
+.video-section iframe {
+    max-width: 100%;
+    border-radius: 8px;
+}
+
+/* Footer */
+
+footer {
+    background-color: #123c69;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+
+    .summary-cards {
+        flex-direction: column;
+    }
+
+    .expenses-section {
+        overflow-x: auto;
+    }
+
+    .expenses-section table {
+        min-width: 550px;
+    }
+
+    .header h1 {
+        font-size: 28px;
+    }
+}
